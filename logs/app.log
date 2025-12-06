@@ -1,0 +1,24 @@
+[2025-12-06T18:03:41.015Z] [DEBUG] Debug start {"step":1}
+[2025-12-06T18:03:41.023Z] [INFO] Server running {"port":3000}
+[2025-12-06T18:03:41.025Z] [WARN] Memory high {"usage":"850MB"}
+[2025-12-06T18:03:41.026Z] [ERROR] DB connection failed
+{"timestamp":"2025-12-06T18:06:13.600Z","level":"debug","message":"Debug start","meta":{"step":1}}
+{"timestamp":"2025-12-06T18:06:13.608Z","level":"info","message":"Server running","meta":{"port":3000}}
+{"timestamp":"2025-12-06T18:06:13.609Z","level":"warn","message":"Memory high","meta":{"usage":"850MB"}}
+{"timestamp":"2025-12-06T18:06:13.610Z","level":"error","message":"DB connection failed","meta":{}}
+[2025-12-06T18:07:16.043Z] [DEBUG] Debug start {"step":1}
+[2025-12-06T18:07:16.050Z] [INFO] Server running {"port":3000}
+[2025-12-06T18:07:16.052Z] [WARN] Memory high {"usage":"850MB"}
+[2025-12-06T18:07:16.053Z] [ERROR] DB connection failed {"code":"ECONNREFUSED"}
+[2025-12-06T18:09:52.622Z] [INFO] Express server started {"port":3000}
+[2025-12-06T18:10:32.016Z] [INFO] Incoming request {"method":"GET","url":"/"}
+[2025-12-06T18:10:32.018Z] [DEBUG] Handling / route
+[2025-12-06T18:10:32.129Z] [INFO] Incoming request {"method":"GET","url":"/favicon.ico"}
+[2025-12-06T18:10:46.321Z] [INFO] Incoming request {"method":"GET","url":"/crash"}
+[2025-12-06T18:10:46.323Z] [ERROR] Crash route error {"message":"Something went wrong!"}
+[2025-12-06T18:11:29.990Z] [INFO] Incoming request {"method":"GET","url":"/crash"}
+[2025-12-06T18:11:29.991Z] [ERROR] Crash route error {"message":"Something went wrong!"}
+[2025-12-06T18:11:40.480Z] [INFO] Incoming request {"method":"GET","url":"/"}
+[2025-12-06T18:11:40.481Z] [DEBUG] Handling / route
+[2025-12-06T18:11:54.365Z] [ERROR] Crash route error {"message":"Something went wrong!"}
+[2025-12-06T18:11:54.365Z] [INFO] Incoming request {"method":"GET","url":"/crash"}

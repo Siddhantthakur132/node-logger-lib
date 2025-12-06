@@ -1,0 +1,4 @@
+[2025-12-06T18:07:16.053Z] [ERROR] DB connection failed {"code":"ECONNREFUSED"}
+[2025-12-06T18:10:46.323Z] [ERROR] Crash route error {"message":"Something went wrong!"}
+[2025-12-06T18:11:29.991Z] [ERROR] Crash route error {"message":"Something went wrong!"}
+[2025-12-06T18:11:54.365Z] [ERROR] Crash route error {"message":"Something went wrong!"}

@@ -1,0 +1,14 @@
+{
+  "name": "logger-lib",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "type": "module",
+ "scripts": {
+  "start": "node examples/basic.js",
+  "server": "node examples/server.js"
+},
+
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
